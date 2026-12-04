@@ -125,7 +125,7 @@ shopify-ai-chatbot/
 
 - [x] Scaffold FE/BE + CORS + repo hygiene
 - [x] Shopify Admin API integration (products, orders)
-- [ ] `/chat` endpoint: retrieve data → compose NL answer with OpenAI
+- [x] `/chat` endpoint: retrieve data → compose NL answer with OpenAI
 - [ ] Chat UI polish (typing indicator, error states)
 - [ ] Metrics: simple latency + success counter
 - [ ] Deployment (Vercel + Render) + live demo link
